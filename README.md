@@ -14,10 +14,6 @@ Current release: Version 1.0 (September 2, 2026)
 
 ## Refresh the data
 
-Place the updated workbook at `RAV-Task1.2-50states.xlsx`, then run:
+The state profiles and map classifications use the November 30, 2026 workbook. Update the operating statutes, administrative rules and executive orders, driver requirements, insurance, commercial deployment, classification, and sources in `data/regulations.json` when a new workbook is available. Each state's `classification` is the workbook's Group A–E value, and workbook citations include a label and an optional URL.
 
-```powershell
-.\tools\extract-regulations.ps1
-```
-
-The original Office files are not included in the public Pages artifact.
+The earlier workbook supplied the bill and act history for the regulation index and enactment chart. The PowerShell extractor reads that earlier workbook format. The original Office files are excluded from the public Pages artifact.

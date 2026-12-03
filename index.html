@@ -4,10 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#fe5c00" />
-    <meta name="description" content="A four-group, state-by-state overview of U.S. automated vehicle regulation." />
+    <meta name="description" content="A five-group, state-by-state overview of U.S. automated vehicle regulation." />
     <title>RAV Regulation Framework and Regulation Analysis</title>
-    <link rel="stylesheet" href="styles.css?v=legend-order" />
-    <script src="script.js?v=label-position-fix" defer></script>
+    <link rel="stylesheet" href="styles.css?v=2026-11-30" />
+    <script src="script.js?v=2026-11-30" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -92,13 +92,19 @@
       <section id="state-explorer" class="section explorer-section">
         <div class="section-heading light-heading"><span class="section-number">03</span><div><span class="section-kicker">Interactive map</span><h2>Select a state. Read its regulatory pathway.</h2></div></div>
         <div class="explorer-toolbar">
-          <p>States are grouped by their highest level of AV authority. Choose a state on the map or jump to a demonstration state.</p>
+          <p>States are grouped by their AV-specific legal frameworks and the scope of authorized operations. Choose a state on the map or jump to a demonstration state.</p>
           <div class="focus-links" aria-label="Demonstration states"><button type="button" data-state-shortcut="Wisconsin">Wisconsin</button><button type="button" data-state-shortcut="Oklahoma">Oklahoma</button><button type="button" data-state-shortcut="Georgia">Georgia</button></div>
         </div>
         <div class="explorer-grid">
           <div class="map-card">
-            <div id="map" class="map-mount" aria-label="Interactive four-group map of U.S. states"><p class="loading-copy">Loading state map…</p></div>
-            <div class="map-legend" aria-label="Four-group map legend"><span><i class="legend-dot group-a"></i><b>Group A</b> No AV-specific framework (17)</span><span><i class="legend-dot group-b"></i><b>Group B</b> In-vehicle safety driver required (4)</span><span><i class="legend-dot group-c"></i><b>Group C</b> Noncommercial driverless operation (6)</span><span><i class="legend-dot group-d"></i><b>Group D</b> Commercial driverless deployment (23)</span></div>
+            <div id="map" class="map-mount" aria-label="Interactive five-group map of U.S. states"><p class="loading-copy">Loading state map…</p></div>
+            <div class="map-legend" aria-label="Five-group map legend">
+              <span><i class="legend-dot group-a"></i><b>Group A</b> No AV-specific framework identified <span id="legend-group-a"></span></span>
+              <span><i class="legend-dot group-b"></i><b>Group B</b> Administrative or executive testing framework <span id="legend-group-b"></span></span>
+              <span><i class="legend-dot group-c"></i><b>Group C</b> Statutory testing with an in-vehicle safety driver <span id="legend-group-c"></span></span>
+              <span><i class="legend-dot group-d"></i><b>Group D</b> Driverless operation or testing without express commercial authorization <span id="legend-group-d"></span></span>
+              <span><i class="legend-dot group-e"></i><b>Group E</b> Express commercial driverless authorization <span id="legend-group-e"></span></span>
+            </div>
             <p class="map-credit">Map geometry adapted from <a href="https://github.com/kaldari/SVG-map-maker" target="_blank" rel="noreferrer">SVG-map-maker</a> (MIT).</p>
           </div>
           <article id="state-detail" class="state-detail" aria-live="polite">
@@ -108,11 +114,11 @@
             </div>
             <p id="detail-status" class="detail-status">Loading regulation profile…</p>
             <dl class="detail-list">
-              <div><dt>Original bill</dt><dd id="detail-bill">—</dd></div><div><dt>Enacted act</dt><dd id="detail-act">—</dd></div><div><dt>Current code</dt><dd id="detail-code">—</dd></div><div><dt>Driver requirement</dt><dd id="detail-driver">—</dd></div><div><dt>Liability</dt><dd id="detail-liability">—</dd></div><div><dt>Commercial deployment</dt><dd id="detail-commercial">—</dd></div>
+              <div><dt>Original bill</dt><dd id="detail-bill">—</dd></div><div><dt>Enacted act</dt><dd id="detail-act">—</dd></div><div><dt>AV-specific operating statutes</dt><dd id="detail-code">—</dd></div><div><dt>Driver requirement</dt><dd id="detail-driver">—</dd></div><div><dt>Liability</dt><dd id="detail-liability">—</dd></div><div><dt>Commercial deployment</dt><dd id="detail-commercial">—</dd></div>
             </dl>
             <details class="more-detail">
               <summary>Procedure, regulation, and sources</summary>
-              <div class="more-detail-grid"><div><h4>Administrative regulation</h4><p id="detail-regulation">—</p></div><div><h4>Procedure</h4><p id="detail-procedure">—</p></div><div><h4>Workbook sources</h4><div id="detail-sources" class="source-list">—</div></div></div>
+              <div class="more-detail-grid"><div><h4>Administrative regulations and executive orders</h4><p id="detail-regulation">—</p></div><div><h4>Procedure from the earlier inventory</h4><p id="detail-procedure">—</p></div><div><h4>Workbook sources</h4><div id="detail-sources" class="source-list">—</div></div></div>
             </details>
           </article>
         </div>
@@ -133,7 +139,13 @@
         <div class="section-heading"><span class="section-number">05</span><div><span class="section-kicker">Regulation index</span><h2>Browse the underlying state records</h2></div></div>
         <div class="table-intro">
           <p>Filter the inventory by state and legal instrument. Each row connects a bill, enacted act, or current code citation to the state’s broader legal posture.</p>
-          <div class="dataset-stats" aria-label="Four-group state summary"><div class="group-stat group-a"><strong id="stat-group-a">17</strong><span>Group A</span></div><div class="group-stat group-b"><strong id="stat-group-b">4</strong><span>Group B</span></div><div class="group-stat group-c"><strong id="stat-group-c">6</strong><span>Group C</span></div><div class="group-stat group-d"><strong id="stat-group-d">23</strong><span>Group D</span></div></div>
+          <div class="dataset-stats" aria-label="Five-group state summary">
+            <div class="group-stat group-a"><strong id="stat-group-a">—</strong><span>Group A</span></div>
+            <div class="group-stat group-b"><strong id="stat-group-b">—</strong><span>Group B</span></div>
+            <div class="group-stat group-c"><strong id="stat-group-c">—</strong><span>Group C</span></div>
+            <div class="group-stat group-d"><strong id="stat-group-d">—</strong><span>Group D</span></div>
+            <div class="group-stat group-e"><strong id="stat-group-e">—</strong><span>Group E</span></div>
+          </div>
         </div>
         <div class="filter-bar">
           <label><span>State</span><select id="state-filter"><option value="all">All states</option></select></label>
@@ -146,7 +158,7 @@
 
       <section id="notes" class="notes-section">
         <div><span class="section-kicker">06 · Notice</span><h2>Research and legal notice</h2></div>
-        <p><strong>Information last updated September 2, 2026.</strong> This site is provided for research purposes only. All information is general in nature and does not constitute legal advice. Laws and regulations may change; consult the cited government authority and a qualified legal professional before making legal, operational, or compliance decisions.</p>
+        <p><strong>State regulation data as of November 30, 2026.</strong> This site is provided for research purposes only. All information is general in nature and does not constitute legal advice. Laws and regulations may change; consult the cited government authority and a qualified legal professional before making legal, operational, or compliance decisions.</p>
       </section>
     </main>
     <footer><p><strong>RAV Regulation Framework and Regulation Analysis</strong></p><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
