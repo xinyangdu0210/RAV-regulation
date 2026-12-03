@@ -20,7 +20,12 @@
         "url": "https://alison.legislature.state.al.us/code-of-alabama?section=32-9C-1"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://alison.legislature.state.al.us/files/pdf/SearchableInstruments/2024RS/SB226-enr.pdf"
+      }
+    ]
   },
   {
     "state": "Alaska",
@@ -38,7 +43,17 @@
     "commercial": "None identified.",
     "procedure": "",
     "sources": [],
-    "classification": "A"
+    "classification": "A",
+    "billSources": [
+      {
+        "label": "SB 148 (2025), pending",
+        "url": "https://www.akleg.gov/basis/Bill/Detail/34?Root=SB+148"
+      },
+      {
+        "label": "HB 217 (2025), pending",
+        "url": "https://www.akleg.gov/basis/get_documents.asp?docid=15318&session=34"
+      }
+    ]
   },
   {
     "state": "Arizona",
@@ -61,7 +76,12 @@
         "url": "https://www.azleg.gov/arsDetail/?title=28"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.azleg.gov/legtext/55leg/1r/bills/hb2813h.htm"
+      }
+    ]
   },
   {
     "state": "Arkansas",
@@ -88,7 +108,12 @@
         "url": "https://codeofarrules.arkansas.gov/Rules/Rule?levelType=part&titleID=27&chapterID=224&subChapterID=274&partID=1010&subPartID=&sectionID="
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2021%2F2021R&id=HB1562"
+      }
+    ]
   },
   {
     "state": "California",
@@ -119,7 +144,12 @@
         "url": "https://regulations.justia.com/states/california/title-13/division-1/chapter-1/article-3-8/"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.leginfo.ca.gov/pub/11-12/bill/sen/sb_1251-1300/sb_1298_bill_20120925_chaptered.html"
+      }
+    ]
   },
   {
     "state": "Colorado",
@@ -150,7 +180,12 @@
         "url": "https://www.codot.gov/programs/innovativemobility/mobility-technology/autonomous-vehicles"
       }
     ],
-    "classification": "D"
+    "classification": "D",
+    "billSources": [
+      {
+        "url": "https://leg.colorado.gov/bills/sb17-213"
+      }
+    ]
   },
   {
     "state": "Connecticut",
@@ -213,7 +248,12 @@
         "url": "https://www.flsenate.gov/Laws/Statutes/2026/0627.749"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://flsenate.gov/Session/Bill/2019/311/?StartTab=RelatedBills"
+      }
+    ]
   },
   {
     "state": "Georgia",
@@ -240,15 +280,20 @@
         "url": "https://advance.lexis.com/documentpage/?pdmfid=1000516&crid=a523f36d-fc1a-4b20-a846-c2dd6be23bb9&nodeid=ABOAACAAEAAEAAS&nodepath=%2FROOT%2FABO%2FABOAAC%2FABOAACAAE%2FABOAACAAEAAE%2FABOAACAAEAAEAAS&level=5&haschildren=&populated=false&title=40-1-166.+Commercial+indemnity+and+liability+insurance.&config=00JAA1MDBlYzczZi1lYjFlLTQxMTgtYWE3OS02YTgyOGM2NWJlMDYKAFBvZENhdGFsb2feed0oM9qoQOMCSJFX5qkd&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A6348-FY71-DYB7-W239-00008-00&ecomp=6gf59kk&prid=2811ccb9-d059-4ffc-aaf9-29d4c55a284d"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.legis.ga.gov/legislation/50834"
+      }
+    ]
   },
   {
     "state": "Hawaii",
     "statute": "Yes",
     "regulation": "Hawaii Administrative Rules, Chapter 19-150 — Autonomous Vehicle Regulations",
     "status": "In-vehicle safety driver required",
-    "bill": "H. B. 2590 (2019)",
-    "year": "2019",
+    "bill": "H. B. 2590 (2020)",
+    "year": "2020",
     "sponsor": "Rep. Henry J.C. Aquino",
     "committee": "HOUSE Committee on JUDICIARY. HOUSE Committee on CONSUMER PROTECTION AND COMMERCE. HOUSE Committee on FINANCE.",
     "act": "",
@@ -267,7 +312,12 @@
         "url": "https://hidot.hawaii.gov/highways/files/2022/08/HAR-19-150-Autonomous-Vehicle-Regulation-FINAL-7-31-2022-STANDARD-FORMAT.pdf"
       }
     ],
-    "classification": "C"
+    "classification": "C",
+    "billSources": [
+      {
+        "url": "https://data.capitol.hawaii.gov/sessions/sessionlaws/Years/SLH2020/SLH2020_Act21.pdf"
+      }
+    ]
   },
   {
     "state": "Idaho",
@@ -308,7 +358,12 @@
         "url": "https://www.illinois.gov/government/executive-orders/executive-order.executive-order-number-13.2018.html"
       }
     ],
-    "classification": "B"
+    "classification": "B",
+    "billSources": [
+      {
+        "url": "https://www.ilga.gov/ftp/legislation/100/BillStatus/HTML/10000HB0791.html"
+      }
+    ]
   },
   {
     "state": "Indiana",
@@ -353,7 +408,12 @@
         "url": "https://www.legis.iowa.gov/law/iowaCode/sections?codeChapter=321"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=SF302&ga=88"
+      }
+    ]
   },
   {
     "state": "Kansas",
@@ -376,7 +436,12 @@
         "url": "https://kslegislature.gov/b2025_26/laws/008_000_0000_chapter/008_029_0000_article/"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.kslegislature.gov/li_2022/b2021_22/measures/sb313/"
+      }
+    ]
   },
   {
     "state": "Kentucky",
@@ -399,15 +464,20 @@
         "url": "https://apps.legislature.ky.gov/law/statutes/chapter.aspx?id=38025"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://apps.legislature.ky.gov/record/24RS/hb7.html"
+      }
+    ]
   },
   {
     "state": "Louisiana",
     "statute": "La. R.S. §§ 32:400.1-32:400.8",
     "regulation": "None identified",
     "status": "Driverless operation authorized",
-    "bill": "H. B. 455 (2017)",
-    "year": "2017",
+    "bill": "H. B. 455 (2019)",
+    "year": "2019",
     "sponsor": "Representative Terry Landry",
     "committee": "HOUSE Committee on TRANSPORTATION, HIGHWAYS AND PUBLIC WORKS.",
     "act": "Act No. 232 of the 2019 Regular Session",
@@ -422,7 +492,12 @@
         "url": "https://legis.la.gov/legis/Law.aspx?p=y&d=1148306"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.legis.la.gov/legis/BillInfo.aspx?b=HB455&s=19RS"
+      }
+    ]
   },
   {
     "state": "Maine",
@@ -445,7 +520,12 @@
         "url": "https://mobile.maine.gov/sos/rulemaking/agency-rules/department-transportation-rules"
       }
     ],
-    "classification": "B"
+    "classification": "B",
+    "billSources": [
+      {
+        "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1724&snum=128"
+      }
+    ]
   },
   {
     "state": "Maryland",
@@ -518,7 +598,12 @@
         "url": "https://www.legislature.mi.gov/Laws/Index?ObjectName=mcl-chap257"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.legislature.mi.gov/Bills/Bill?ObjectName=2016-SB-0995"
+      }
+    ]
   },
   {
     "state": "Minnesota",
@@ -564,7 +649,12 @@
         "url": "https://law.justia.com/codes/mississippi/title-63/chapter-35/"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://billstatus.ls.state.ms.us/documents/2023/html/HB/1000-1099/HB1003SG.htm"
+      }
+    ]
   },
   {
     "state": "Missouri",
@@ -605,7 +695,12 @@
         "url": "https://mca.legmt.gov/bills/mca/title_0610/chapter_0060/part_0040/sections_index.html"
       }
     ],
-    "classification": "D"
+    "classification": "D",
+    "billSources": [
+      {
+        "url": "https://archive.legmt.gov/content/Sessions/69th/Contractor_index/CH0355.pdf"
+      }
+    ]
   },
   {
     "state": "Nebraska",
@@ -628,7 +723,12 @@
         "url": "https://nebraskalegislature.gov/laws/browse-chapters.php?chapter=60"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=34326"
+      }
+    ]
   },
   {
     "state": "Nevada",
@@ -663,7 +763,12 @@
         "url": "https://www.leg.state.nv.us/nac/NAC-706B.html"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://archive.leg.state.nv.us/session/76th2011/bills/ab/ab511_en.pdf"
+      }
+    ]
   },
   {
     "state": "New Hampshire",
@@ -686,7 +791,12 @@
         "url": "https://gc.nh.gov/rsa/html/NHTOC/NHTOC-XX.htm"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://gc.nh.gov/bill_status/legacy/bs2016/billText.aspx?id=863&sy=2019&txtFormat=html"
+      }
+    ]
   },
   {
     "state": "New Jersey",
@@ -731,7 +841,12 @@
         "url": "https://www.srca.nm.gov/parts/title18/18.024.0001.html"
       }
     ],
-    "classification": "D"
+    "classification": "D",
+    "billSources": [
+      {
+        "url": "https://www.nmlegis.gov/Legislation/Legislation?chamber=H&legNo=270&legType=B&year=21"
+      }
+    ]
   },
   {
     "state": "New York",
@@ -754,7 +869,12 @@
         "url": "https://www.nysenate.gov/legislation/bills/2025/A10008/amendment/C"
       }
     ],
-    "classification": "C"
+    "classification": "C",
+    "billSources": [
+      {
+        "url": "https://www.nysenate.gov/legislation/bills/2017/S2005/amendment/C"
+      }
+    ]
   },
   {
     "state": "North Carolina",
@@ -777,7 +897,12 @@
         "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/PDF/ByArticle/Chapter_20/Article_18.pdf"
       }
     ],
-    "classification": "D"
+    "classification": "D",
+    "billSources": [
+      {
+        "url": "https://www.ncleg.gov/BillLookup/2017/H469"
+      }
+    ]
   },
   {
     "state": "North Dakota",
@@ -804,7 +929,12 @@
         "url": "https://ndlegis.gov/cencode/t39c01.pdf"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://ndlegis.gov/assembly/66-2019/regular/bill-overview/bo1418.html"
+      }
+    ]
   },
   {
     "state": "Ohio",
@@ -850,7 +980,12 @@
         "url": "https://www.oklegislature.gov/OK_Statutes/CompleteTitles/os47.pdf"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=SB1541&session=2200"
+      }
+    ]
   },
   {
     "state": "Oregon",
@@ -896,7 +1031,12 @@
         "url": "https://www.palegis.us/statutes/consolidated/view-statute?chpt=85&div=0&ttl=75&txtType=HTM"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.palegis.us/legislation/bills/2021/hb2398"
+      }
+    ]
   },
   {
     "state": "Rhode Island",
@@ -955,7 +1095,12 @@
         "url": "https://sdlegislature.gov/Statutes/32-41"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://sdlegislature.gov/Session/Bill/24662"
+      }
+    ]
   },
   {
     "state": "Tennessee",
@@ -978,7 +1123,12 @@
         "url": "https://advance.lexis.com/documentpage/?pdmfid=1000516&crid=a457db2c-83f7-465e-bdd8-06d3090e7dde&nodeid=ACDABEAAB&nodepath=%2FROOT%2FACD%2FACDABE%2FACDABEAAB&level=3&haschildren=&populated=false&title=55-30-101.+Short+title.&config=025054JABlOTJjNmIyNi0wYjI0LTRjZGEtYWE5ZC0zNGFhOWNhMjFlNDgKAFBvZENhdGFsb2cDFQ14bX2GfyBTaI9WcPX5&pddocfullpath=%2Fshared%2Fdocument%2Fstatutes-legislation%2Furn%3AcontentItem%3A5NV6-2P10-R03N-74FM-00008-00&ecomp=6gf5kkk&prid=8f88fe87-ce35-4b6b-94ce-3a1eb049d1d4"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://wapp.capitol.tn.gov/apps/BillInfo/Default?BillNumber=SB0151&GA=110"
+      }
+    ]
   },
   {
     "state": "Texas",
@@ -1005,7 +1155,12 @@
         "url": "https://texas-sos.appianportalsgov.com/rules-and-meetings?chapter=220&interface=VIEW_TAC&part=10&title=43"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://capitol.texas.gov/tlodocs/85R/billtext/html/SB02205F.htm"
+      }
+    ]
   },
   {
     "state": "Utah",
@@ -1028,7 +1183,12 @@
         "url": "https://le.utah.gov/xcode/Title41/Chapter26/41-26.html?v=C41-26_2016051020160510"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://le.utah.gov/~2019/bills/static/HB0101.html"
+      }
+    ]
   },
   {
     "state": "Vermont",
@@ -1051,7 +1211,12 @@
         "url": "https://legislature.vermont.gov/statutes/chapter/23/041"
       }
     ],
-    "classification": "C"
+    "classification": "C",
+    "billSources": [
+      {
+        "url": "https://legislature.vermont.gov/bill/status/2020/S.149"
+      }
+    ]
   },
   {
     "state": "Virginia",
@@ -1100,7 +1265,12 @@
         "url": "https://governor.wa.gov/sites/default/files/exe_order/17-02AutonomouVehicles.pdf"
       }
     ],
-    "classification": "D"
+    "classification": "D",
+    "billSources": [
+      {
+        "url": "https://app.leg.wa.gov/billsummary/?billNumber=2676&initiative=False&year=2020"
+      }
+    ]
   },
   {
     "state": "West Virginia",
@@ -1123,7 +1293,12 @@
         "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/HB4787%20SUB%20ENR.pdf"
       }
     ],
-    "classification": "E"
+    "classification": "E",
+    "billSources": [
+      {
+        "url": "https://www.wvlegislature.gov/Bill_Text_HTML/2022_SESSIONS/RS/bills/HB4787%20SUB%20ENR.pdf"
+      }
+    ]
   },
   {
     "state": "Wisconsin",
